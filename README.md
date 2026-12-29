@@ -4,7 +4,7 @@ AICT Lab Portfolio – 2026 CYS
 
 About Me
 
-My name is Wania Fatima. I am a Computer Engineering student at UET Lahore.
+My name is## Wania Fatima. I am a Computer Engineering student at UET Lahore.
 
 About This Portfolio
 
@@ -36,7 +36,7 @@ Skills
 * Snap Programming
 * Git and GitHub
 
-Goal
+## Goal
 
 To improve my technical skills and build a strong foundation in Information and Communication Technology.
 
